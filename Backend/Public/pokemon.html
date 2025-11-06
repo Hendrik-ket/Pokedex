@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pokémon Details</title>
+  <link rel="stylesheet" href="style/pokemondetails.css">
+  <link rel="stylesheet" href="style/type.css">
+  <script src="scripts/pokemondetails.js" defer></script>
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+</head>
+
+<body>
+  <h1>Pokémon Details</h1>
+  <a href="index.html" class="back-button">← Back to Pokédex</a>
+  <div id="details" class="pokemon-details"></div>
+  <div id="type-effectiveness" class="type-effectiveness effect-details">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<audio id="bg-music" src="Centre.mp3" loop style="display:none;"></audio>
+
+<div style="text-align:center; margin:15px;" class="volume-mixer">
+  <label for="volume-slider" style="color:white;">🔊 Volume:</label>
+  <input type="range" id="volume-slider" min="0" max="1" step="0.01" style="width:200px;">
+</div>
+
+</body>
+
+</html>
